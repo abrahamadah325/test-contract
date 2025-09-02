@@ -1,0 +1,60 @@
+{
+  "name": "test-contract",
+  "version": "1.0.0",
+  "description": "Enhanced Clarity smart contract project for test-contract with comprehensive testing and tooling",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "clarinet test && npm run test:integration",
+    "test:unit": "clarinet test",
+    "test:integration": "node tests/integration.js",
+    "test:coverage": "clarinet test --coverage",
+    "check": "clarinet check",
+    "lint": "echo 'Linting Clarity contracts...' && clarinet check",
+    "format": "echo 'Formatting contracts...'",
+    "build": "npm run check && npm run test",
+    "deploy:testnet": "clarinet deploy --testnet",
+    "deploy:mainnet": "clarinet deploy --mainnet",
+    "console": "clarinet console",
+    "cost": "clarinet cost",
+    "start": "clarinet console",
+    "clean": "rm -rf .clarinet coverage/ node_modules/"
+  },
+  "keywords": [
+    "clarity",
+    "smart-contracts",
+    "stacks",
+    "blockchain",
+    "test contract",
+    "defi",
+    "web3"
+  ],
+  "author": {
+    "name": "Enhanced Auto-Clarity Generator",
+    "email": "generator@clarity-projects.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/test-contract.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/test-contract/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/test-contract#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "clarinet": {
+    "version": ">=1.5.0",
+    "contracts": [
+      "simple-test"
+    ]
+  }
+}
